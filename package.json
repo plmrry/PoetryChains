@@ -6,7 +6,7 @@
     "coffee-script": "^1.12.7",
     "coffeeify": "^1.1.0",
     "cors": "^2.7.1",
-    "express": "^4.13.1",
+    "express": "^4.22.0",
     "forever": "^0.15.3",
     "load-bmfont": "^1.2.3",
     "promise": "^7.0.3"
